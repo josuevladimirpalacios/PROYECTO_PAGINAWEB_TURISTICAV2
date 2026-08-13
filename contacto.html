@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contacta al Portal Turístico de El Salvador: formulario, dirección en San Salvador, teléfono y correo de soporte.">
+    <title>El Salvador Turismo | Contacto</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🇸🇻</text></svg>">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <!-- ==================== HEADER / NAVEGACIÓN ==================== -->
+    <header class="header">
+        <div class="contenedor header-contenedor">
+            <a href="index.html" class="logo">
+                <span class="logo-icono" aria-hidden="true">ES</span>
+                <span>El Salvador <span class="logo-dorado">Turismo</span></span>
+            </a>
+
+            <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-hidden="true">
+            <label for="menu-toggle" class="menu-icon" aria-label="Abrir menú de navegación">
+                <span></span><span></span><span></span>
+            </label>
+
+            <nav class="menu" aria-label="Navegación principal">
+                <a href="index.html">Inicio</a>
+                <a href="destinos.html">Destinos</a>
+                <a href="gastronomia.html">Gastronomía</a>
+                <a href="contacto.html" class="activo">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- ==================== BANNER DE LA PÁGINA ==================== -->
+        <section class="hero-pagina hero-contacto" aria-label="Encabezado de contacto">
+            <div class="contenedor">
+                <h1>Contáctanos</h1>
+                <p>¿Dudas sobre tu viaje? Escríbenos y te ayudaremos a planificar la aventura perfecta por El Salvador.</p>
+            </div>
+        </section>
+
+        <!-- ==================== FORMULARIO + DATOS ==================== -->
+        <section class="seccion" id="contacto">
+            <div class="contenedor">
+                <div class="contacto-grid">
+
+                    <!-- Columna 1: Formulario -->
+                    <div class="columna-formulario">
+                        <form class="formulario" action="#" method="post">
+                            <h2>✉️ Envíanos un Mensaje</h2>
+
+                            <div class="campo">
+                                <label for="nombre">Nombre completo</label>
+                                <input type="text" id="nombre" name="nombre" placeholder="Ej. Ana Martínez" required>
+                            </div>
+
+                            <div class="campo">
+                                <label for="correo">Correo electrónico</label>
+                                <input type="email" id="correo" name="correo" placeholder="Ej. ana@correo.com" required>
+                            </div>
+
+                            <div class="campo">
+                                <label for="asunto">Asunto</label>
+                                <input type="text" id="asunto" name="asunto" placeholder="Ej. Consulta sobre Surf City" required>
+                            </div>
+
+                            <div class="campo">
+                                <label for="mensaje">Mensaje</label>
+                                <textarea id="mensaje" name="mensaje" placeholder="Cuéntanos en qué podemos ayudarte..." required></textarea>
+                            </div>
+
+                            <p class="nota">* Todos los campos son obligatorios.</p>
+
+                            <button type="submit" class="btn btn-dorado btn-block">Enviar Mensaje</button>
+                        </form>
+                    </div>
+
+                    <!-- Columna 2: Datos de contacto + mapa -->
+                    <aside class="columna-info" aria-label="Información de contacto">
+                        <div class="info-contacto">
+                            <h2>📞 Información de Contacto</h2>
+
+                            <div class="dato">
+                                <span class="dato-icono" aria-hidden="true">📍</span>
+                                <div>
+                                    <h3>Dirección</h3>
+                                    <p>Bulevar de los Héroes, Edificio Turístico N.º 120,<br>San Salvador, El Salvador</p>
+                                </div>
+                            </div>
+
+                            <div class="dato">
+                                <span class="dato-icono" aria-hidden="true">📞</span>
+                                <div>
+                                    <h3>Teléfono</h3>
+                                    <p>+503 2222 5555</p>
+                                </div>
+                            </div>
+
+                            <div class="dato">
+                                <span class="dato-icono" aria-hidden="true">✉️</span>
+                                <div>
+                                    <h3>Correo de soporte</h3>
+                                    <p>soporte@elsalvadorturismo.sv</p>
+                                </div>
+                            </div>
+
+                            <div class="dato">
+                                <span class="dato-icono" aria-hidden="true">🕐</span>
+                                <div>
+                                    <h3>Horario de atención</h3>
+                                    <p>Lunes a viernes · 8:00 a. m. – 5:00 p. m.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Contenedor visual tipo mapa -->
+                        <div class="mapa" role="img" aria-label="Mapa ilustrativo de la ubicación de nuestra oficina en San Salvador">
+                            <img src="https://images.pexels.com/photos/33193004/pexels-photo-33193004.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200" alt="Vista panorámica de la ciudad de San Salvador al atardecer" loading="lazy">
+                            <span class="mapa-overlay" aria-hidden="true"></span>
+                            <span class="mapa-pin">📍 San Salvador, El Salvador</span>
+                        </div>
+                    </aside>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="contenedor">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo">
+                        <span class="logo-icono" aria-hidden="true">ES</span>
+                        <span>El Salvador <span class="logo-dorado">Turismo</span></span>
+                    </a>
+                    <p>Portal oficial de turismo: descubre los destinos, la cultura y los sabores que hacen único a El Salvador.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul class="footer-enlaces">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="destinos.html">Destinos</a></li>
+                        <li><a href="gastronomia.html">Gastronomía</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Síguenos</h4>
+                    <div class="social">
+                        <a href="#" aria-label="Facebook (enlace ficticio)">fb</a>
+                        <a href="#" aria-label="Instagram (enlace ficticio)">ig</a>
+                        <a href="#" aria-label="X / Twitter (enlace ficticio)">x</a>
+                        <a href="#" aria-label="YouTube (enlace ficticio)">yt</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 El Salvador Turismo. Todos los derechos reservados. | Hecho con ❤️ en El Salvador 🇸🇻</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

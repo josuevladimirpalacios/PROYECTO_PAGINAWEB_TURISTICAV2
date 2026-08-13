@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Gastronomía salvadoreña: pupusas, sopa de pata, empanadas de plátano y atol de elote con sus ingredientes.">
+    <title>El Salvador Turismo | Gastronomía</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🇸🇻</text></svg>">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <!-- ==================== HEADER / NAVEGACIÓN ==================== -->
+    <header class="header">
+        <div class="contenedor header-contenedor">
+            <a href="index.html" class="logo">
+                <span class="logo-icono" aria-hidden="true">ES</span>
+                <span>El Salvador <span class="logo-dorado">Turismo</span></span>
+            </a>
+
+            <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-hidden="true">
+            <label for="menu-toggle" class="menu-icon" aria-label="Abrir menú de navegación">
+                <span></span><span></span><span></span>
+            </label>
+
+            <nav class="menu" aria-label="Navegación principal">
+                <a href="index.html">Inicio</a>
+                <a href="destinos.html">Destinos</a>
+                <a href="gastronomia.html" class="activo">Gastronomía</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- ==================== BANNER DE LA PÁGINA ==================== -->
+        <section class="hero-pagina hero-gastronomia" aria-label="Encabezado de gastronomía">
+            <div class="contenedor">
+                <h1>Sabor El Salvador</h1>
+                <p>Un recorrido por cuatro clásicos de la cocina salvadoreña que conquistan paladares de todo el mundo.</p>
+            </div>
+        </section>
+
+        <!-- ==================== MENÚ GASTRONÓMICO ==================== -->
+        <section class="seccion" id="platillos">
+            <div class="contenedor">
+                <div class="encabezado-seccion">
+                    <h2 class="titulo-seccion">Platillos Típicos</h2>
+                    <p class="subtitulo-seccion">Recetas con historia, ingredientes frescos y el sabor inconfundible del maíz y el plátano.</p>
+                </div>
+
+                <div class="grid grid-4">
+
+                    <!-- Platillo 1: Pupusas -->
+                    <article class="card">
+                        <div class="card-media">
+                            <img src="https://images.pexels.com/photos/30005123/pexels-photo-30005123.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200" alt="Pupusas de maíz cocinándose en un comal caliente" loading="lazy">
+                            <span class="badge">Plato Nacional</span>
+                        </div>
+                        <div class="card-cuerpo">
+                            <h3>Pupusas</h3>
+                            <ul class="ingredientes">
+                                <li>Masa de maíz o arroz</li>
+                                <li>Quesillo fresco</li>
+                                <li>Chicharrón, frijol o loroco</li>
+                                <li>Curtido y salsa de tomate</li>
+                            </ul>
+                            <span class="hora-chip">⏰ Mejor hora: almuerzo o cena</span>
+                        </div>
+                    </article>
+
+                    <!-- Platillo 2: Sopa de Pata -->
+                    <article class="card">
+                        <div class="card-media">
+                            <img src="https://images.pexels.com/photos/37065023/pexels-photo-37065023.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200" alt="Tazón de sopa espesa de res con verduras y especias" loading="lazy">
+                            <span class="badge">Sopa Tradicional</span>
+                        </div>
+                        <div class="card-cuerpo">
+                            <h3>Sopa de Pata</h3>
+                            <ul class="ingredientes">
+                                <li>Pata de res en trozos</li>
+                                <li>Maíz blanco y frijoles rojos</li>
+                                <li>Yuca, plátano y repollo</li>
+                                <li>Especias y limón al gusto</li>
+                            </ul>
+                            <span class="hora-chip">⏰ Tradicional: fines de semana</span>
+                        </div>
+                    </article>
+
+                    <!-- Platillo 3: Empanadas de Plátano -->
+                    <article class="card">
+                        <div class="card-media">
+                            <img src="https://images.pexels.com/photos/27556970/pexels-photo-27556970.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200" alt="Empanadas doradas de plátano maduro sobre un plato blanco" loading="lazy">
+                            <span class="badge">Postre Típico</span>
+                        </div>
+                        <div class="card-cuerpo">
+                            <h3>Empanadas de Plátano</h3>
+                            <ul class="ingredientes">
+                                <li>Plátano maduro</li>
+                                <li>Leche poleada (leche espesa)</li>
+                                <li>Azúcar y canela</li>
+                                <li>Aceite para freír</li>
+                            </ul>
+                            <span class="hora-chip">⏰ Mejor hora: merienda o postre</span>
+                        </div>
+                    </article>
+
+                    <!-- Platillo 4: Atol de Elote -->
+                    <article class="card">
+                        <div class="card-media">
+                            <img src="https://images.pexels.com/photos/28453670/pexels-photo-28453670.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200" alt="Elote tierno recién cosechado, ingrediente principal del atol" loading="lazy">
+                            <span class="badge">Bebida Caliente</span>
+                        </div>
+                        <div class="card-cuerpo">
+                            <h3>Atol de Elote</h3>
+                            <ul class="ingredientes">
+                                <li>Elote tierno molido</li>
+                                <li>Leche entera</li>
+                                <li>Azúcar y canela</li>
+                                <li>Pizca de maicena</li>
+                            </ul>
+                            <span class="hora-chip">⏰ Mejor hora: tarde fresca o noche</span>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== BANDA CTA ==================== -->
+        <section class="cta" aria-label="Llamado a la acción">
+            <div class="contenedor">
+                <h2>🍽️ ¿Se te abrió el apetito?</h2>
+                <p>Descubre los destinos donde puedes probar estos platillos directamente de la cocina salvadoreña.</p>
+                <a href="destinos.html" class="btn btn-dorado">Explorar Destinos</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="contenedor">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo">
+                        <span class="logo-icono" aria-hidden="true">ES</span>
+                        <span>El Salvador <span class="logo-dorado">Turismo</span></span>
+                    </a>
+                    <p>Portal oficial de turismo: descubre los destinos, la cultura y los sabores que hacen único a El Salvador.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul class="footer-enlaces">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="destinos.html">Destinos</a></li>
+                        <li><a href="gastronomia.html">Gastronomía</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Síguenos</h4>
+                    <div class="social">
+                        <a href="#" aria-label="Facebook (enlace ficticio)">fb</a>
+                        <a href="#" aria-label="Instagram (enlace ficticio)">ig</a>
+                        <a href="#" aria-label="X / Twitter (enlace ficticio)">x</a>
+                        <a href="#" aria-label="YouTube (enlace ficticio)">yt</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 El Salvador Turismo. Todos los derechos reservados. | Hecho con ❤️ en El Salvador 🇸🇻</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

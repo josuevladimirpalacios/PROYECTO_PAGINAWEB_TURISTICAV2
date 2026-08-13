@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portal Turístico de El Salvador: descubre playas, volcanes, cultura y gastronomía del corazón de Centroamérica.">
+    <title>El Salvador Turismo | Inicio</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🇸🇻</text></svg>">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <!-- ==================== HEADER / NAVEGACIÓN ==================== -->
+    <header class="header">
+        <div class="contenedor header-contenedor">
+            <a href="index.html" class="logo">
+                <span class="logo-icono" aria-hidden="true">ES</span>
+                <span>El Salvador <span class="logo-dorado">Turismo</span></span>
+            </a>
+
+            <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-hidden="true">
+            <label for="menu-toggle" class="menu-icon" aria-label="Abrir menú de navegación">
+                <span></span><span></span><span></span>
+            </label>
+
+            <nav class="menu" aria-label="Navegación principal">
+                <a href="index.html" class="activo">Inicio</a>
+                <a href="destinos.html">Destinos</a>
+                <a href="gastronomia.html">Gastronomía</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- ==================== HERO DE BIENVENIDA ==================== -->
+        <section class="hero" aria-label="Bienvenida">
+            <div class="hero-contenido">
+                <span class="hero-badge">🇸🇻 Bienvenidos al Pulgarcito de América</span>
+                <h1>Descubre <span class="resaltado">El Salvador</span></h1>
+                <p>Playas legendarias, volcanes majestuosos y la calidez de su gente te esperan en el corazón de Centroamérica.</p>
+                <div class="hero-acciones">
+                    <a href="destinos.html" class="btn btn-dorado">Explorar Destinos</a>
+                    <a href="contacto.html" class="btn btn-outline">Contáctanos</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== RESUMEN: 3 TARJETAS DESTACADAS ==================== -->
+        <section class="seccion" id="resumen">
+            <div class="contenedor">
+                <div class="encabezado-seccion">
+                    <h2 class="titulo-seccion">Vive el Corazón de Centroamérica</h2>
+                    <p class="subtitulo-seccion">Tres razones por las que El Salvador se ha convertido en uno de los destinos más vibrantes de la región.</p>
+                </div>
+
+                <div class="grid grid-3">
+                    <!-- Tarjeta: Cultura -->
+                    <article class="card">
+                        <div class="card-media">
+                            <img src="https://images.pexels.com/photos/29907876/pexels-photo-29907876.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200" alt="Calle colorida con decoraciones tradicionales de un pueblo de El Salvador" loading="lazy">
+                            <span class="badge">Cultura</span>
+                        </div>
+                        <div class="card-cuerpo">
+                            <span class="card-ubicacion">📍 Pueblos vivos de El Salvador</span>
+                            <h3>Cultura y Tradiciones</h3>
+                            <p>Artesanías, festivales y una herencia ancestral que se respira en cada plaza, mercado y mural de sus pintorescos pueblos.</p>
+                            <a href="destinos.html" class="btn btn-primario btn-small">Descubrir</a>
+                        </div>
+                    </article>
+
+                    <!-- Tarjeta: Playas -->
+                    <article class="card">
+                        <div class="card-media">
+                            <img src="https://images.pexels.com/photos/5006538/pexels-photo-5006538.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200" alt="Surfistas disfrutando las olas al atardecer en la playa" loading="lazy">
+                            <span class="badge">Playas</span>
+                        </div>
+                        <div class="card-cuerpo">
+                            <span class="card-ubicacion">📍 Costa del Pacífico</span>
+                            <h3>Playas y Surf</h3>
+                            <p>El Salvador es la capital del surf de Centroamérica, con olas de clase mundial, arena negra y atardeceres dorados todo el año.</p>
+                            <a href="destinos.html" class="btn btn-primario btn-small">Descubrir</a>
+                        </div>
+                    </article>
+
+                    <!-- Tarjeta: Volcanes -->
+                    <article class="card">
+                        <div class="card-media">
+                            <img src="https://images.pexels.com/photos/37245215/pexels-photo-37245215.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200" alt="Volcán de Izalco rodeado de vegetación tropical en El Salvador" loading="lazy">
+                            <span class="badge">Volcanes</span>
+                        </div>
+                        <div class="card-cuerpo">
+                            <span class="card-ubicacion">📍 Sierra de Apaneca-Ilamatepec</span>
+                            <h3>Volcanes y Naturaleza</h3>
+                            <p>Cráteres color turquesa, senderos entre cafetales y miradores con las mejores vistas de Centroamérica.</p>
+                            <a href="destinos.html" class="btn btn-primario btn-small">Descubrir</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== BANDA CTA ==================== -->
+        <section class="cta" aria-label="Llamado a la acción">
+            <div class="contenedor">
+                <h2>¿Listo para tu próxima aventura?</h2>
+                <p>De la Ruta de las Flores a las olas de Surf City: planifica hoy el viaje de tu vida por El Salvador.</p>
+                <a href="destinos.html" class="btn btn-dorado">Ver Destinos Imperdibles</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="contenedor">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo">
+                        <span class="logo-icono" aria-hidden="true">ES</span>
+                        <span>El Salvador <span class="logo-dorado">Turismo</span></span>
+                    </a>
+                    <p>Portal oficial de turismo: descubre los destinos, la cultura y los sabores que hacen único a El Salvador.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul class="footer-enlaces">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="destinos.html">Destinos</a></li>
+                        <li><a href="gastronomia.html">Gastronomía</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Síguenos</h4>
+                    <div class="social">
+                        <a href="#" aria-label="Facebook (enlace ficticio)">fb</a>
+                        <a href="#" aria-label="Instagram (enlace ficticio)">ig</a>
+                        <a href="#" aria-label="X / Twitter (enlace ficticio)">x</a>
+                        <a href="#" aria-label="YouTube (enlace ficticio)">yt</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 El Salvador Turismo. Todos los derechos reservados. | Hecho con ❤️ en El Salvador 🇸🇻</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
